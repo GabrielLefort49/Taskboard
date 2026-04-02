@@ -4,6 +4,7 @@ on: [push, pull_request]
 jobs:
   test:
     runs-on: ubuntu-latest
+    name: Run tests for Taskboard
     env:
       PORT: 3000
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
